@@ -123,7 +123,7 @@ de maneira mais produtiva , comparada com a que termos agora.
 
 # 7.1-Restrições de Design
 
-deve ser intuitiva e simples de se usar. sem muitos exageros.
+O Design da modificação do sistema deve ser intuitiva e simples de se usar. sem muitos exageros.
 
 # 7.2-Restrições de Segurança
 
