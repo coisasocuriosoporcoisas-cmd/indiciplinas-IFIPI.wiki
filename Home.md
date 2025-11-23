@@ -3,7 +3,7 @@
 
 indisciplina-IFPI-Angical. 
 
- O foco do projeto é encontrar soluções possíveis para a aplicação de penalidade Aos estudantes que apresentarem comportamento inadequado.
+ O foco do projeto é encontrar soluções possíveis para a aplicação de penalidade aos estudantes que apresentarem comportamento inadequado.
 de maneira mais produtiva , comparada com a que termos agora.
 
 # 2- Problemas
@@ -13,13 +13,13 @@ de maneira mais produtiva , comparada com a que termos agora.
 |-----|---------|
 |O que acontece|  É emitido um documento dedicado ao pai  ficando a cago do aluno á entrega-lo, o que pode ou não ocorrer |
 |O impacto do problema é|  A PUNIÇÃO TARDIA DO ALUNO. |
-| Uma solução seria| um espaço no sistema SUAP, dedicado aos país e responsáveis.      |
+| Uma solução seria | Notificação para o responsável, ela seria via e-mail ou Whatsapp, nela teria o que ocorreu, e a sugestão de acompanhar o processor através do  sistema SUAP. Caso o responsável entre no sistema, haverá  um campo com a palavra : Estado do processo de Indisciplina do aluno ,  com três tipos de estados: -- **o primeiro - aguardando  averiguação da direção, O segundo - aguardando a assinatura do responsável, A terceira - processor em andamento (Mostrando a  penalidade aplicada e até quando ela será cumprida)** e, à medida que o processor for evoluindo, cada um dos três tipos de estados será cumprido. | 
 
 |O problema é| Emitir a penalidade   |
 |-----|---------|
-|O que acontece|  O IFIPI possui um sistema que demanda muito tempo para que a punição seja aplicada, , pois o  modelo impresso trará grandes dificuldade  já que poderá se perdido rapidamente, ou seja atrapalhará o andamento  do processo. |
-|O impacto do problema é| acumulo de documentos impressos e sua perda. |
-| Uma solução seria|  atenção maior no processo de punição, ter um dia adequado para averiguar o caso de cada turma, sempre em uma parte especifica  de  cada mês e dentro do SUAP, ter uma parte mostrado aos professores e gestores quem seriam "julgados neste mês, dia e hora."   |
+|O que acontece|  O IFPI possui um sistema que demanda muito tempo para que a punição seja aplicada, pois o  modelo impresso traz grandes dificuldade, como a necessidade de averiguação da direção para que o processor inicie o seu andamento, fora  que poderá se perdido rapidamente, atrapalhando  o andamento  do processo. |
+|O impacto do problema é| Burocrácia no andar do documento.  e  cúmulo de documentos impressos e sua perda. |
+| Uma solução seria| Ter um documento pré-definido que auxilie  a direção  no momento de emitir ao responsável, o que facilitaria na parte do  acúmulo de papeis. |
 
 
 
@@ -28,8 +28,8 @@ de maneira mais produtiva , comparada com a que termos agora.
 
 |Problema| Descrição|
 |--------|----------|
-| Falta de rapidez nas punições        |  com a dificuldade de comunicação entre país e gestores, isso afeta diretamente entre punição do aluno.    |
-| Modelo impresso| embora seja o mais adequado, ele têm se mostrado dificultoso na hora da punição, visto que, a margem de punidos é tão grane que afeta diretamente na hora de aplica a  punição|
+| Falta de rapidez nas punições        |  Como relatado há uma  dificuldade de comunicação entre responsável  e o processo de seus filhos na instituição  , isso afeta diretamente entre punição do aluno, já que muitos país em sua maioria não têm o contado devido com o andamento de seus filhos.    |
+| Modelo impresso| Embora seja o mais adequado, ele têm se mostrado dificultoso na hora da punição, visto que, vários alunos que cometerão algum tipo de inflação, omitem o documento dedicado aos pais |
  
 
 
@@ -63,39 +63,41 @@ de maneira mais produtiva , comparada com a que termos agora.
 
 # 4.1- Perspectiva do Produto:
 
-É esperado sua adição no sistema da instituição suap, trazendo uma eficiência maior do que a forma atual de advêrtencia, a ideia é substituir tornando  a integração de resposáveis e gestores maiores, o que flexibilizar o grande caminho que havia d e ser percorrido antes para que uma punição fosse aplicada.
+É esperado sua adição no sistema da instituição suap, trazendo uma eficiência maior do que a atual forma de advertência, a ideia é substituir, adicionando a um campo dedicado aos  responsáveis e uma forma mais eficiente de emitir os documentos aos responsáveis. facilitando a aplicação da penalidade ao aluno.
 # 4.2-  Resumo dos Recursos:
 
 
 |Benefício para o cliente| Recursos de Suporte |
 |---|----|
 | Reduzir a complexidade em relação a aplicação de punições através de um documento pré-definido que será assinado pela direção   | Diminuir a complexidade no momento de emitir o documento.|
-|Estabelecer um contato melhor entre responsáveis e gestores na aplicação da penalidade | eliminar a falta de contato entre o responsável e o gesto|
+|Estabelecer um contato melhor  entre responsáveis e gestores na aplicação da penalidade | eliminando a falta de contato entre o responsável e a instituição.|
 | Diminuir o tempo para aplicar a punição | é esperado que o sistema seja mais rápido em contata a direção e o responsável |
 
 
 
 # 5-Recursos do Produto(Funcionalidades)
 
- * cadastra responsável
- * emitir pedido de ao aluno penalidade
- * documento pré-definido
+ * Login do responsável no sistema. 
+ * cadastrar  a penalidade cometida pelo aluno. 
+ * Documento pré-definido
  * visualiza estado da  punição - se foi, em processor  ou não aplicada.
  * notificação via e-mail ao responsável-(para que ele fique ciente da situação do aluno, antes da aprovação).
 
-|||
+|Funcionalidade |Resumo|
 |---|---|
-| cadastra responsável | País poderão  entra no sistema Suap através de um login própio |
-|emitir pedido de ao aluno penalidade| Professor relatará rapidamente  o que ocorreu nisso um documento será enviado a direção. |
+| Login do responsável no sistema | País poderão  entra no sistema Suap através de um login própio |
+|Cadastrar  a penalidade cometida pelo aluno| Professor relatará rapidamente  o que ocorreu nisso um documento será enviado a direção. |
 | documento pré-definido | Este documento, terá uma estrutura padronizada é conterá o relato do professor e terá uma parte dedicada  a assinatura  da direção  |
-|visualiza estado da  punição| Nesta função o usuário poderá acompanhar o processor se já foi confirmado , se está em processor  ou não foi  aplicada.|
-| notificação via e-mail ao responsável | O sistema emitirá automaticamente após a solicitação do professor para que o pai  fique ciente da situação de seu filho  |
+|Visualiza estado da  punição| Nesta função o usuário poderá acompanhar o processor se já foi confirmado , se está em processor  ou não foi  aplicada.|
+| Notificação via e-mail ao responsável | O sistema emitirá automaticamente após a solicitação do professor para que o pai  fique ciente da situação de seu filho  |
 
 
 # 6 - Casos de Uso
 # 6.1-Diagrama de Casos de Uso
 
-<img width="699" height="658" alt="image" src="https://github.com/user-attachments/assets/e6776384-bdca-4d22-9bc3-fb0ef98780d5" />
+<img width="710" height="691" alt="image" src="https://github.com/user-attachments/assets/8700d0a4-c0fb-46f8-9bff-35af7c28145e" />
+
+
 
 
 
@@ -109,11 +111,11 @@ de maneira mais produtiva , comparada com a que termos agora.
 
 **3- É gerado uma notificação ao pai do aluno.**
 
-**4- automaticamente o é gerado o  processor na tela  do e pai aluno.**
+**4- automaticamente o é gerado o status de  processor  de indisciplina no campo do suap dedicado ao responsável  e aluno.**
 
 **5- a direção averiguar o caso.**
 
-**6 - emissão  ao responsável é  realizada após a averiguação  da direção.**
+**6 - emissão  do documento ao  responsável é  realizada após a averiguação  da direção.**
 
 **7- finalização  da operação.**
 
@@ -123,8 +125,7 @@ de maneira mais produtiva , comparada com a que termos agora.
 
 # 7.1-Restrições de Design
 
-O Design da modificação do sistema deve ser intuitiva e simples de se usar. sem muitos exageros.
-
+O Design da modificação do sistema deve ser intuitiva e simples, mantendo o design atual.
 # 7.2-Restrições de Segurança
 
 Os dados armazenados pelo sistema em relação aos alunos e seus pais deverão ser mantidos em sigilos.  
