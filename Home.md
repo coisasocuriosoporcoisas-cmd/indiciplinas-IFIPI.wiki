@@ -109,11 +109,11 @@ de maneira mais produtiva , comparada com a que termos agora.
 
 **1- Aluno comete a indisciplina.**
 
-**2- professor emite a registra a indisciplina.**
+**2- professor registra a indisciplina.**
 
 **3- É gerado uma notificação ao pai do aluno.**
 
-**4- automaticamente o é gerado o status de  processor  de indisciplina no campo do suap dedicado ao responsável  e aluno.**
+**4- automaticamente  é gerado o status de  processor  de indisciplina no campo dedicado a ela no suap.(responsável e aluno acompanha o processo).**
 
 **5- a direção averiguar o caso.**
 
