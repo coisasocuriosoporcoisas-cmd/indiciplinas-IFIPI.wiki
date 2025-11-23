@@ -132,4 +132,4 @@ Os dados armazenados pelo sistema em relação aos alunos e seus pais deverão s
 
 # 7.3  Restrições de Metodologia (Processos e Ferramentas)
 
-O processo realizado será através de práticas  ágeis  e competentes ao problema que foi solicitado pelo cliente, utilizando uma ferramentas relaicionadas ao sistema já usado.
+O processo realizado será através de práticas  ágeis  e competentes, ao problema que foi solicitado pelo cliente, utilizando  ferramentas relacionadas ao sistema atual.
