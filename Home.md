@@ -95,7 +95,9 @@ de maneira mais produtiva , comparada com a que termos agora.
 # 6 - Casos de Uso
 # 6.1-Diagrama de Casos de Uso
 
-<img width="710" height="691" alt="image" src="https://github.com/user-attachments/assets/8700d0a4-c0fb-46f8-9bff-35af7c28145e" />
+<img width="611" height="635" alt="image" src="https://github.com/user-attachments/assets/7c1ad4d4-4a9a-4c28-9e5d-5ed09eb8e261" />
+
+
 
 
 
