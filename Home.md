@@ -44,15 +44,15 @@ de maneira mais produtiva , comparada com a que termos agora.
 |Alunos | Grupo de pessoas que são Estudantes do IFPI    |  Visualizar seu estado em relação ás indisciplina que poderão ou não comete algum inflação |
 |Responsáveis | Grupo de pessoas com contado com algum aluno da instituição. | visualizar a situação do aluno em relação a suas indisciplinas |
 |Professor | Membro responsável por emitir a inflação |  Relatar a inflação cometida, cadastrá-la  e a  encaminha a direção  |
-|Direção  Escolar| Parte que Responsável por coordenar e auxiliar Coordenadores, professores e alunos  | Sua principal função será averiguará a situação do aluno que  cometeu  a inflação e encaminha a inflação  |
+|Direção  Escolar| Parte que Responsável por coordenar e auxiliar Coordenadores, professores e alunos  | Sua principal função será averiguará a situação do aluno que  cometeu  a inflação e emitir o documento para aplica a punição.  |
 
 # 3.2- Resumo dos Usuários
 
 |Nome | Descrição |
 |---|---|
-|Aluno | Responsável por comete a inflação  e poderá vizualizar-lá |
-|Professor | Será responsável por cadastra dentro do Suap a inflação cometida, que será encaminhada a direção. |
-|Direção Escolar | Recebera a inflação, a partir disso fará um relato a respeito do caso e emitirá a punição.|
+|Aluno | Responsável por comete a inflação  ele  poderá visualiza o processo.  |
+|Professor | Será responsável por cadastra a inflação cometida, que será encaminhada a direção e uma notificação ao reponsável. |
+|Direção Escolar | Recebera a inflação, a partir disso fará um relatório  a respeito do caso, e emitirá o documento com a punição.|
 
 
 
@@ -70,7 +70,7 @@ de maneira mais produtiva , comparada com a que termos agora.
 |Benefício para o cliente| Recursos de Suporte |
 |---|----|
 | Reduzir a complexidade em relação a aplicação de punições através de um documento pré-definido que será assinado pela direção   | Diminuir a complexidade no momento de emitir o documento.|
-|Estabelecer um contato melhor  entre responsáveis e gestores na aplicação da penalidade | eliminando a falta de contato entre o responsável e a instituição.|
+|Estabelecer um contato melhor  entre responsáveis e instituição na aplicação da penalidade | eliminando a falta de contato entre o responsável e a instituição.|
 | Diminuir o tempo para aplicar a punição | é esperado que o sistema seja mais rápido em contata a direção e o responsável |
 
 
@@ -81,15 +81,15 @@ de maneira mais produtiva , comparada com a que termos agora.
  * cadastrar  a penalidade cometida pelo aluno. 
  * Documento pré-definido
  * visualiza estado da  punição - se foi, em processor  ou não aplicada.
- * notificação via e-mail ao responsável-(para que ele fique ciente da situação do aluno, antes da aprovação).
+ * notificação via e-mail ou whatsapp para o responsável.
 
 |Funcionalidade |Resumo|
 |---|---|
-| Login do responsável no sistema | País poderão  entra no sistema Suap através de um login própio |
+| Login do responsável no sistema | País poderão  entra no sistema Suap através de um login próprio(através de seu cpf e sua data de nascimento como senha ) |
 |Cadastrar  a penalidade cometida pelo aluno| Professor relatará rapidamente  o que ocorreu nisso um documento será enviado a direção. |
-| documento pré-definido | Este documento, terá uma estrutura padronizada é conterá o relato do professor e terá uma parte dedicada  a assinatura  da direção  |
+| documento pré-definido | Este documento, terá uma estrutura padronizada é conterá o relato do professor e terá uma parte dedicada  a assinatura  da direção. |
 |Visualiza estado da  punição| Nesta função o usuário poderá acompanhar o processor se já foi confirmado , se está em processor  ou não foi  aplicada.|
-| Notificação via e-mail ao responsável | O sistema emitirá automaticamente após a solicitação do professor para que o pai  fique ciente da situação de seu filho  |
+| Notificação  ao responsável | O sistema emitirá automaticamente após a solicitação do professor para que o pai  fique ciente da situação de seu filho  |
 
 
 # 6 - Casos de Uso
@@ -109,17 +109,21 @@ de maneira mais produtiva , comparada com a que termos agora.
 
 **1- Aluno comete a indisciplina.**
 
-**2- professor registra a indisciplina.**
+**2- Professor registra a indisciplina.**
 
 **3- É gerado uma notificação ao pai do aluno.**
 
-**4- automaticamente  é gerado o status de  processor  de indisciplina no campo dedicado a ela no suap.(responsável e aluno acompanha o processo).**
+**4- automaticamente  é gerado o status de  processor  de indisciplina no campo dedicado ao  responsável e aluno.**
 
-**5- a direção averiguar o caso.**
+**5- É enviado o pedido de indisciplina do professor a direção**
 
-**6 - emissão  do documento ao  responsável é  realizada após a averiguação  da direção.**
+**6- Então, a direção averiguar o caso.**
 
-**7- finalização  da operação.**
+**7- Após  a averiguação, é emitido um documento que o responsável deverá assinar.**
+
+**8- Após a assinatura do responsável , a penalidade será aplicada.**
+
+**9- finalizando  a  operação.**
 
 
 # 7- Restrições
