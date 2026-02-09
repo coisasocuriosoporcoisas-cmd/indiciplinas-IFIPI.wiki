@@ -30,9 +30,7 @@ de maneira mais produtiva , comparada com a que termos agora.
 |--------|----------|
 | Falta de rapidez nas punições        |  Como relatado há uma  dificuldade de comunicação entre responsável  e o processo de seus filhos na instituição  , isso afeta diretamente entre punição do aluno, já que muitos país em sua maioria não têm o contado devido com o andamento de seus filhos.    |
 | Modelo impresso| Embora seja o mais adequado, ele têm se mostrado dificultoso na hora da punição, visto que, vários alunos que cometerão algum tipo de inflação, omitem o documento dedicado aos pais |
- # 2.3 - Diagrama de classe 
 
-<img width="1349" height="694" alt="Diagrama " src="https://github.com/user-attachments/assets/a23ce106-6b86-4755-8a22-81e9cea3cc8f" />
 
 
 
