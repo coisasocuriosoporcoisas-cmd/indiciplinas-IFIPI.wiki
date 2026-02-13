@@ -5,10 +5,10 @@ Infrações Disciplinares
 O modelo de classes foi projetado para representar as principais entidades e seus relacionamentos no processo de gestão de infrações. A estrutura utiliza herança (Generalização) para agrupar papéis de usuários e associações para conectar as diferentes partes do fluxo, desde o registro da infração até sua conclusão.
 
 # 2. Diagrama de Classes
-O diagrama abaixo oferece uma representação visual do modelo.
+O diagrama abaixo oferece uma representação visual do modelo. Trazendo desde a genelarização de classe a suas respectiveis subclasses 
 
 
-<img width="2681" height="2539" alt="Diagrama sem nome-Página-1 drawio" src="https://github.com/user-attachments/assets/b32bef77-c447-4100-a288-6a7fdb516add" />
+<img width="1000" height="500" alt="Diagrama sem nome-Página-1 drawio" src="https://github.com/user-attachments/assets/e48e914a-5204-4c52-8f3e-454f880279bf" />
 
 
 # 3. Catálogo de Classes
