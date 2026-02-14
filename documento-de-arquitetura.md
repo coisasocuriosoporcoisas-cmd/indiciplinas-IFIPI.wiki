@@ -5,10 +5,29 @@
 O modelo de classes foi projetado para representar as principais entidades e seus relacionamentos no processo de gestão de infrações. A estrutura utiliza herança (Generalização) para agrupar papéis de usuários e associações para conectar as diferentes partes do fluxo, desde o registro da infração até sua conclusão.
 
 # 2. Diagrama de Classes
-O diagrama abaixo oferece uma representação visual do modelo. Trazendo desde a genelarização de classe a suas respectiveis subclasses 
+O diagrama abaixo oferece uma representação visual do modelo. Trazendo, uma Superclasse que servirá como classe responsável por organizar as Subclasses solicitadas. 
 
 
-<img width="1080" height="540" alt="Diagrama sem nome-Página-1 drawio (1)" src="https://github.com/user-attachments/assets/902c517e-67cb-4e15-b6c8-a5b5d87583bd" />
+<img width="3000" height="1500" alt="image" src="https://github.com/user-attachments/assets/13964673-c103-4276-9ac8-80ad8d206bb1" />
+
+
+ # conforme solicitado o diagrama apresenta os seguintes do compornetentes do UML:
+
+
+ - Uma superclasse que represente a pessoa física, éromitindo maior vizualidade e entendimento do que está acontecendo ao úsuarío.
+ - Classe abstratas que respresente objetos físicos ou não do mundo real, para facilidade de entedimento a sua futura ultilização.
+ - Representaçõo de setas corretas que conectam cada classe com sua classe correspodente.
+ - Generalização ao máximo para o que o fluxo faça sentido e possa ser adaptavél futuramente.
+
+# Guiar de como visual das Setas UML:
+  - As que reprezentam açãoes, do Funcionario físico dentro do sistema são representadas atráves de setas amarelas.
+  - A represntação de setas biderecinais são usadas e usada a cor azul.
+  - para represnta herança ultilizei um caminho na direita e subsetas que se ligam a ele.
+
+
+O diagrama faz parte da arquitetação sobre a melhoria do modo em que as infrações são relaizadas no sistema atual do IFPI, com o objetivo de melhorara o atual sistemaa o mordenizado, sendo integrado um processo mais equilibarado e completo do que o atual, prezando pela qualidade de atendimento e  aramenamento de dados, para assim, quem cometeu ainfração seja pernalizado o quanto antes. melhorando o ciclo de vida atual.
+
+
 
 
 # 3. Catálogo de Classes
@@ -22,8 +41,12 @@ A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atr
 |Professor| Subclasse de Pessoa, o responsável por relata a infração.| matricula e turma relacionada  |
 |Coodernador| Subclasse de Pessoa que representa que é uma das chaves cruciais para o andar da infração| matricula funcionário e o setor responsável.|
 |Direção | Subclasse de Pessoa que Opera como regente para a determinar a pernalidade do aluno.| maricula da gestora |
-|Infração | Classe responsável por armazena o relato do professor sobre a ocorrência do aluno.| tipo de infraçao,data da infração, relato do professor e sattus sobre a averiguação do caso. |
-
+|Infração | Classe responsável por armazenar o relato do professor sobre a ocorrência do aluno.| tipo de infraçao,data da infração, relato do professor e sattus sobre a averiguação do caso. |
+|Registro_infração| Subclasse que tem como obejtivo, guarda o registro da infração craida pelo profssor para que os devidos respionsaveis averiguir o caso.| a classe não possui atributos, sevindo como um struct dentro do sistema.|
+|Notificação | classe resposavel por guarda as informações da notificação gerada ao resposavel pelo sistema quando a infração for criada| ID, assunto, data e email_resposavel. |
+|Pernalidade | Classe que representa a pernlidade que será atribuida ao pernalizado, no caso o aluno, essa infração segue  como uma das mais importates dentro do sitema, já que ela que será a reposavel pela emitissção real da infraçõ.| ID, nivel_penalidade, descricao, prazo e satatus|
+|Assinatura |classe resposavel por aramzena o documento que será enviadao ao resposavel e por guarda a assinatura do mesmo, além de servir como elemento chave para o inicio da aplicação da pernalidade própriamnete dita.| ID, assinatura_resposavel, data e status |
+| Aplicacao de pernalidade|  calsse que serve como a monitorara da pernalidade da infracção que constatimente será atualizada de arcdo com o prazo estimadp pela direção.| status.|
 # 4. Dicionário de Dados
 Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descrição e regras de negócio.
 
