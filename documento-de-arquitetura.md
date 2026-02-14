@@ -7,8 +7,7 @@ O modelo de classes foi projetado para representar as principais entidades e seu
 # 2. Diagrama de Classes
 O diagrama abaixo oferece uma representação visual do modelo. Trazendo, uma Superclasse que servirá como classe responsável por organizar as Subclasses solicitadas. 
 
-
-<img width="3000" height="1500" alt="image" src="https://github.com/user-attachments/assets/13964673-c103-4276-9ac8-80ad8d206bb1" />
+<img width="1080" height="540" alt="image" src="https://github.com/user-attachments/assets/8bd710ac-5c0e-4439-a9cd-1ed27025f754" />
 
 
  # conforme solicitado o diagrama apresenta os seguintes do compornetentes do UML:
@@ -33,11 +32,11 @@ O diagrama faz parte da arquitetação sobre a melhoria do modo em que as infra�
 # 3. Catálogo de Classes
 A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atributos principais.
 
-|Classe|Descrição|Atributos Principais|
-|------|---------|--------------------|
-|Pessoa|Superclasse abstrata que representa qualquer pessoa que interage com o sistema.|Nome, email, telefone,cpf|
-|Aluno|Subclasse de Pessoa. Representa o estudante que cometeu a infração.|matricula, turma|
-|Responsável| Subclasse que reprenseta o Responsável do aluno,caso ele seja menor de idade. posuíndo uma relação bidimensinal com a classe, já que conpartilha uma relação de depêndecia com o aluno. |   matrícula do aluno, turma do filho e  paretesco|
+|Classe|Descrição|Atributos Principais|Medótos da classe|
+|------|---------|--------------------|------|
+|Pessoa|Superclasse abstrata que representa qualquer pessoa que interage com o sistema.|Nome, email, telefone,cpf| Login(CPF, email): Boolean|
+|Aluno|Subclasse de Pessoa. Representa o estudante que cometeu a infração.|matricula, turma|Visualiza_infraco(): void|
+|Responsável| Subclasse que reprenseta o Responsável do aluno,caso ele seja menor de idade. posuíndo uma relação bidimensinal com a classe, já que conpartilha uma relação de depêndecia com o aluno. |   matrícula do aluno, turma do filho e  paretesco|Visualiza_infraco(): void e assinar_documento(string):string|
 |Professor| Subclasse de Pessoa, o responsável por relata a infração.| matricula e turma relacionada  |
 |Coodernador| Subclasse de Pessoa que representa que é uma das chaves cruciais para o andar da infração| matricula funcionário e o setor responsável.|
 |Direção | Subclasse de Pessoa que Opera como regente para a determinar a pernalidade do aluno.| maricula da gestora |
@@ -54,6 +53,7 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 |------|--------|----|---------|-----------------|
 |Pessoa|nome|String(100)|Nome completo da pessoa.|Obrigatório|
 ||email|String(100)|Email para login e notificações.|Obrigatório,Único|
+||Cpf| INT| mercanismo único entre cada usuario, servindo como atributo sercúdario ou prímario para login.|Obrigátorio e único.|
 ||||||
 |Aluno|matricula|String(50)|Matrícula única do aluno.|Chave primária|
 ||||||
