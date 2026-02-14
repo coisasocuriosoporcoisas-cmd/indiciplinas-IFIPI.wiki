@@ -6,8 +6,7 @@ O modelo de classes foi projetado para representar as principais entidades e seu
 
 # 2. Diagrama de Classes
 O diagrama abaixo oferece uma representação visual do modelo. Trazendo, uma Superclasse que servirá como classe responsável por organizar as Subclasses solicitadas. 
-
-<img width="1080" height="540" alt="image" src="https://github.com/user-attachments/assets/8bd710ac-5c0e-4439-a9cd-1ed27025f754" />
+<img width="2000" height="1010" alt="image" src="https://github.com/user-attachments/assets/85f54e74-e8a3-46ff-a100-7413989e92cc" />
 
 
  # conforme solicitado o diagrama apresenta os seguintes do compornetentes do UML:
